@@ -45,7 +45,7 @@
           app = {
             promptDelete = false;
             newFileLocation = "current";
-            attachmentFolderPath = "./";
+            attachmentFolderPath = "./attachments";
           };
 
           communityPlugins = [
