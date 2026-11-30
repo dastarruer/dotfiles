@@ -40,6 +40,8 @@
             "global-search"
             "switcher"
             "command-palette"
+            "canvas"
+            "word-count"
           ];
 
           app = {
