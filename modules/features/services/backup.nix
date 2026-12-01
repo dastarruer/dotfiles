@@ -69,7 +69,7 @@
         services.restic.enable = true;
         services.restic.backups = lib.mkIf config.custom.backup.secretsReady {
           usb = {
-            repository = "${hmConfig.home.homeDirectory}/usb/backups";
+            repository = "/run/media/dastarruer/d6928c0a-3790-4e79-9acc-5b2de0ccb790/backups";
             passwordFile = usbPasswordPath;
             paths = config.custom.backup.backupPaths;
             initialize = true;
