@@ -12,15 +12,6 @@
     lib.mkIf (screenshot == "hyprshot") {
       home-manager.users.dastarruer = lib.mkIf hyprland {
         wayland.windowManager.hyprland.settings = {
-          # Let grim capture screen
-          permission = [
-            {
-              binary = "${lib.getExe pkgs.grim}";
-              type = "screencopy";
-              mode = "allow";
-            }
-          ];
-
           bind = [
             # Screenshot selected region
             {

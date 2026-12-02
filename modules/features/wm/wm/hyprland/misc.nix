@@ -27,9 +27,6 @@
           ecosystem = {
             # no i cant donate sorry
             no_donation_nag = true;
-
-            # enable hyprland's new permission system
-            enforce_permissions = true;
           };
 
           general = {

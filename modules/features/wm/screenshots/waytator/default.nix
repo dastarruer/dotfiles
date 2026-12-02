@@ -39,16 +39,6 @@
               no_anim = true;
             }
           ];
-
-          # Let waytator capture the screen
-          permission = [
-            {
-              binary = lib.getExe pkgs.waytator;
-              type = "screencopy";
-              mode = "allow";
-            }
-          ];
-
           bind = [
             # Screenshot selected region
             {
