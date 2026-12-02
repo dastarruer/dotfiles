@@ -116,8 +116,8 @@
         launcher = "noctalia";
         clipboard = "noctalia";
         screenshot = {
-          kind = "hyprshot";
-          path = "${config.home-manager.users.dastarruer.home.homeDirectory}/Pictures/screenshots";
+          kind = "waytator";
+          path = "${config.home-manager.users.dastarruer.home.homeDirectory}/Pictures/Screenshots";
         };
       };
 
