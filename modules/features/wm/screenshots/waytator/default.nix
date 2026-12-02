@@ -15,7 +15,7 @@
         partOf = ["graphical-session.target"];
         after = ["graphical-session.target"];
         serviceConfig = {
-          ExecStart = "${lib.getExe pkgs.librepods} --gapplication-service";
+          ExecStart = "${lib.getExe pkgs.waytator} --gapplication-service";
           Restart = "on-failure";
           RestartSec = 3;
         };
