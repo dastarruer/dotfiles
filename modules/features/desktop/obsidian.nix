@@ -52,6 +52,9 @@
 
           communityPlugins = [
             {
+              pkg = pkgs.obsidianPlugins.obsidian-editor-shortcuts;
+            }
+            {
               pkg = pkgs.obsidianPlugins.mononote;
             }
             {
