@@ -50,21 +50,18 @@
             attachmentFolderPath = "./attachments";
           };
 
-          communityPlugins = [
+          communityPlugins = with pkgs.obsidianPlugins; [
             {
-              pkg = pkgs.obsidianPlugins.obsidian-editor-shortcuts;
+              pkg = obsidian-editor-shortcuts;
             }
             {
-              pkg = pkgs.obsidianPlugins.mononote;
+              pkg = mononote;
             }
             {
-              pkg = pkgs.obsidianPlugins.recent-files-obsidian;
+              pkg = recent-files-obsidian;
             }
             {
-              pkg = pkgs.obsidianPlugins.obsidian-annotator;
-            }
-            {
-              pkg = pkgs.obsidianPlugins.obsidian-linter;
+              pkg = obsidian-linter;
               settings = {
                 ruleConfigs = {
                   add-blank-line-after-yaml.enabled = true;
