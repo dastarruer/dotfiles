@@ -64,6 +64,21 @@
               url = "https://mail.google.com/mail/u/1/#inbox";
               keyword = "gmail";
             }
+            {
+              name = "Gdocs";
+              url = "https://docs.google.com/document/u/0/?tgif=d";
+              keyword = "docs";
+            }
+            {
+              name = "Gslides";
+              url = "https://docs.google.com/presentation/u/0/?tgif=d";
+              keyword = "slides";
+            }
+            {
+              name = "AP Vybz Drive";
+              url = "https://drive.google.com/drive/folders/1jRt85GKj6IHpIeeFzZJU_grEhw3KCHjd";
+              keyword = "vybz";
+            }
           ];
         };
       };
