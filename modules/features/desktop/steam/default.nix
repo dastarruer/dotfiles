@@ -55,6 +55,7 @@
       localNetworkGameTransfers.openFirewall = true;
 
       extraCompatPackages = [pkgs.proton-ge-bin];
+      extraPackages = [config.home-manager.users.dastarruer.programs.mangohud.package];
     };
 
     programs.steam.config = {
@@ -64,6 +65,8 @@
     };
 
     home-manager.users.dastarruer = {
+      programs.mangohud.enable = true;
+
       services.ludusavi.settings.roots = lib.mkIf ludusavi.enable [
         {
           path = "~/.local/share/Steam";
