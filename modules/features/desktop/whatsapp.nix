@@ -4,9 +4,7 @@
     pkgs,
     lib,
     ...
-  }: let
-    hyprland = config.custom.wm.wm == "hyprland";
-  in {
+  }: {
     systemd.user.services.zapfast = {
       description = "Auto-start zapfast in the background";
       wantedBy = ["graphical-session.target"];
@@ -22,16 +20,9 @@
         StartLimitBurst = 5;
       };
     };
-    
+
     home-manager.users.dastarruer = {
       home.packages = [pkgs.zapfast];
-
-      wayland.windowManager.hyprland.settings.window_rule = lib.mkIf hyprland [
-        {
-          match.title = "ZapFast";
-          workspace = "4 silent";
-        }
-      ];
     };
   };
 }
