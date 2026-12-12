@@ -12,8 +12,8 @@
     smfPrefix = "3086416570";
 
     smfZip = pkgs.fetchzip {
-      url = "https://github.com/atampy25/simple-mod-framework/releases/download/2.33.46/Release.zip";
-      hash = "sha256-BfcCfL0OXvyGiWbxNvgp9py+jIcG+YN+RlnMCDpQMts=";
+      url = "https://github.com/atampy25/simple-mod-framework/releases/download/2.33.47/Release.zip";
+      hash = "sha256-fhzQF478ON4uTsqK0yJsecxRbVO5ND9f6CWZ96GZbLg=";
       stripRoot = false;
     };
 
@@ -35,13 +35,13 @@
       hash = "sha256-OPeHXVBGMfMxNrEra0Wa3SiwD70h1lF3Ml/ktsRTwlM=";
     };
     freelancerVariations = pkgs.fetchzip {
-      url = "https://github.com/Kevin-Rudd/FV-Autoupdater/releases/download/2.0.1/Freelancer.Variations.2.0.1.zip";
-      hash = "sha256-Y54B+nv9GRGjUcw9aestXGl/c4htPYNFYvlT94tGWo0=";
+      url = "https://github.com/Kevin-Rudd/FV-Autoupdater/releases/download/2.1.0/Freelancer.Variations.2.1.0.zip";
+      hash = "sha256-Qn9DNAyk1jf3kBXOiV0xVPZ/cRf8RxnsCLz66HT+U14=";
       stripRoot = false;
     };
     glacierOrganisationCommunityPatches = pkgs.fetchzip {
-      url = "https://github.com/glacier-modding/H3-Unofficial-Community-Patch/releases/download/1.163.0/mod.framework.zip";
-      hash = "sha256-g+6mcORcE0RjeTMsABs6oknL9EZamp2zBv3oFS8dtNQ=";
+      url = "https://github.com/glacier-modding/H3-Unofficial-Community-Patch/releases/download/1.165.1/mod.framework.zip";
+      hash = "sha256-pizt0ukXTNnAHL5JbNbKATV7t7P3yPLBgMFoSrFvs9E=";
     };
     invalidEarpiecevoices = pkgs.fetchzip {
       url = "https://github.com/scrungofan/handler-dialogue/releases/download/1.6.0/mod.framework.zip";

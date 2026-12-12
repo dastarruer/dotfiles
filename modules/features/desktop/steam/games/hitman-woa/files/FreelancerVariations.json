@@ -1,6 +1,28 @@
 {
   "patches": [
     {
+      "id": "2aacb6cd-3b8f-44e8-aacb-1d323e1e485a",
+      "bricks": [
+        "assembly:/_pro/scenes/missions/thefacility/mission_mild_cuba.brick"
+      ],
+      "hardbricks": [
+        "assembly:/_pro/scenes/missions/thefacility/outfits_prologue.brick"
+      ],
+      "clearDefaultBricks": true,
+      "resetVRBricks": true
+    },
+    {
+      "id": "c8c4d3b1-a9e5-40dc-a948-7e364d787ff5",
+      "bricks": [
+        "assembly:/_pro/scenes/missions/thefacility/mission_hot_cuba.brick"
+      ],
+      "hardbricks": [
+        "assembly:/_pro/scenes/missions/thefacility/outfits_prologue.brick"
+      ],
+      "clearDefaultBricks": true,
+      "resetVRBricks": true
+    },
+    {
       "id": "ebb8cdab-e521-4ba8-9288-d697b1aaaba7",
       "bricks": [
         "assembly:/_pro/scenes/missions/paris/thebanker_mild.brick",
@@ -122,7 +144,7 @@
         "assembly:/_pro/scenes/missions/colorado_2/mission_mild_spades.brick"
       ],
       "hardbricks": [],
-      "clearDefaultBricks": true,
+      "clearDefaultBricks": false,
       "resetVRBricks": false
     },
     {
@@ -133,7 +155,7 @@
         "assembly:/_pro/scenes/missions/colorado_2/mission_hot_spades.brick"
       ],
       "hardbricks": [],
-      "clearDefaultBricks": true,
+      "clearDefaultBricks": false,
       "resetVRBricks": false
     },
     {
@@ -166,7 +188,6 @@
         "assembly:/_pro/scenes/missions/sheep/mild_sheep.brick",
         "assembly:/_pro/scenes/missions/sheep/mild_adonis_sunrise.brick",
         "assembly:/_pro/scenes/missions/sheep/mild_adonis_sunset.brick",
-        "assembly:/_pro/scenes/missions/sheep/mild_adonis_midday.brick",
         "assembly:/_pro/scenes/missions/sheep/mild_adonis.brick",
         "assembly:/_pro/scenes/missions/sheep/mild_shamrock.brick"
       ],
@@ -182,71 +203,10 @@
         "assembly:/_pro/scenes/missions/sheep/mission_hot_adonis.brick",
         "assembly:/_pro/scenes/missions/sheep/hot_adonis_sunrise.brick",
         "assembly:/_pro/scenes/missions/sheep/hot_adonis_sunset.brick",
-        "assembly:/_pro/scenes/missions/sheep/hot_adonis_midday.brick",
         "assembly:/_pro/scenes/missions/sheep/hot_shamrock.brick"
       ],
       "hardbricks": [
         "assembly:/_pro/scenes/missions/sheep/difficulty_hard_newzealand_sheep.brick"
-      ],
-      "clearDefaultBricks": true,
-      "resetVRBricks": true
-    },
-    {
-      "id": "79afb4a5-bb4e-4dd4-a53e-d63b366e6c44",
-      "bricks": [],
-      "hardbricks": [
-        "assembly:/_pro/scenes/missions/salty/mission_seagull/difficulty_hard_hantu.brick"
-      ],
-      "clearDefaultBricks": true,
-      "resetVRBricks": true
-    },
-    {
-      "id": "c2227b36-db89-4e79-bb1b-daf24a4b7117",
-      "bricks": [],
-      "hardbricks": [
-        "assembly:/_pro/scenes/missions/salty/mission_seagull/difficulty_hard_hantu.brick"
-      ],
-      "clearDefaultBricks": true,
-      "resetVRBricks": true
-    },
-    {
-      "id": "2aacb6cd-3b8f-44e8-aacb-1d323e1e485a",
-      "bricks": [
-        "assembly:/_pro/scenes/missions/thefacility/mission_mild_cuba.brick",
-        "assembly:/_pro/scenes/missions/thefacility/mild_cuba_day.brick"
-      ],
-      "hardbricks": [
-        "assembly:/_pro/scenes/missions/thefacility/outfits_prologue.brick"
-      ],
-      "clearDefaultBricks": true,
-      "resetVRBricks": true
-    },
-    {
-      "id": "c8c4d3b1-a9e5-40dc-a948-7e364d787ff5",
-      "bricks": [
-        "assembly:/_pro/scenes/missions/thefacility/mission_hot_cuba.brick",
-        "assembly:/_pro/scenes/missions/thefacility/hot_cuba_day.brick"
-      ],
-      "hardbricks": [
-        "assembly:/_pro/scenes/missions/thefacility/outfits_prologue.brick"
-      ],
-      "clearDefaultBricks": true,
-      "resetVRBricks": true
-    },
-    {
-      "id": "f128650c-96db-4a55-ab28-95bc2983687e",
-      "bricks": [],
-      "hardbricks": [
-        "assembly:/_pro/scenes/missions/trapped/difficulty_hard_trapped_wolverine.brick"
-      ],
-      "clearDefaultBricks": true,
-      "resetVRBricks": true
-    },
-    {
-      "id": "be9e444d-f58c-4c45-8d33-745dce403ef2",
-      "bricks": [],
-      "hardbricks": [
-        "assembly:/_pro/scenes/missions/trapped/difficulty_hard_trapped_wolverine.brick"
       ],
       "clearDefaultBricks": true,
       "resetVRBricks": true
@@ -353,7 +313,7 @@
       ],
       "hardbricks": [],
       "clearDefaultBricks": false,
-      "resetVRBricks": true
+      "resetVRBricks": false
     },
     {
       "id": "aa6447f6-7566-4e54-b1c9-15fa3d4acb39",
@@ -364,6 +324,24 @@
       ],
       "hardbricks": [],
       "clearDefaultBricks": false,
+      "resetVRBricks": false
+    },
+    {
+      "id": "79afb4a5-bb4e-4dd4-a53e-d63b366e6c44",
+      "bricks": [],
+      "hardbricks": [
+        "assembly:/_pro/scenes/missions/salty/mission_seagull/difficulty_hard_hantu.brick"
+      ],
+      "clearDefaultBricks": true,
+      "resetVRBricks": true
+    },
+    {
+      "id": "c2227b36-db89-4e79-bb1b-daf24a4b7117",
+      "bricks": [],
+      "hardbricks": [
+        "assembly:/_pro/scenes/missions/salty/mission_seagull/difficulty_hard_hantu.brick"
+      ],
+      "clearDefaultBricks": true,
       "resetVRBricks": true
     },
     {
@@ -372,7 +350,7 @@
         "assembly:/_pro/scenes/missions/greedy/mission_raccoon/mild_midday.brick"
       ],
       "hardbricks": [],
-      "clearDefaultBricks": true,
+      "clearDefaultBricks": false,
       "resetVRBricks": false
     },
     {
@@ -381,7 +359,7 @@
         "assembly:/_pro/scenes/missions/greedy/mission_raccoon/raccoon_midday.brick"
       ],
       "hardbricks": [],
-      "clearDefaultBricks": true,
+      "clearDefaultBricks": false,
       "resetVRBricks": false
     },
     {
@@ -392,7 +370,7 @@
         "assembly:/_pro/scenes/missions/opulent/mission_stingray/mission_mild_hilo.brick"
       ],
       "hardbricks": [],
-      "clearDefaultBricks": true,
+      "clearDefaultBricks": false,
       "resetVRBricks": false
     },
     {
@@ -403,7 +381,7 @@
         "assembly:/_pro/scenes/missions/opulent/mission_stingray/mission_hot_hilo.brick"
       ],
       "hardbricks": [],
-      "clearDefaultBricks": true,
+      "clearDefaultBricks": false,
       "resetVRBricks": false
     },
     {
@@ -517,17 +495,43 @@
       "resetVRBricks": false
     },
     {
-      "id": "060a48f0-117b-4b22-a165-111fd4a5b745",
+      "id": "f128650c-96db-4a55-ab28-95bc2983687e",
       "bricks": [],
-      "hardbricks": [],
+      "hardbricks": [
+        "assembly:/_pro/scenes/missions/trapped/difficulty_hard_trapped_wolverine.brick"
+      ],
       "clearDefaultBricks": true,
+      "resetVRBricks": true
+    },
+    {
+      "id": "be9e444d-f58c-4c45-8d33-745dce403ef2",
+      "bricks": [],
+      "hardbricks": [
+        "assembly:/_pro/scenes/missions/trapped/difficulty_hard_trapped_wolverine.brick"
+      ],
+      "clearDefaultBricks": true,
+      "resetVRBricks": true
+    },
+    {
+      "id": "060a48f0-117b-4b22-a165-111fd4a5b745",
+      "bricks": [
+        "assembly:/_pro/scenes/missions/rocky/mild_midday_poker.brick",
+        "assembly:/_pro/scenes/missions/rocky/mild_sunset_poker.brick",
+        "assembly:/_pro/scenes/missions/rocky/mild_mutiny.brick"
+      ],
+      "hardbricks": [],
+      "clearDefaultBricks": false,
       "resetVRBricks": false
     },
     {
       "id": "3e72588a-46ea-4cb8-a10f-e2242ca8cc99",
-      "bricks": [],
+      "bricks": [
+        "assembly:/_pro/scenes/missions/rocky/hot_midday_poker.brick",
+        "assembly:/_pro/scenes/missions/rocky/hot_sunset_poker.brick",
+        "assembly:/_pro/scenes/missions/rocky/hot_mutiny.brick"
+      ],
       "hardbricks": [],
-      "clearDefaultBricks": true,
+      "clearDefaultBricks": false,
       "resetVRBricks": false
     }
   ],
@@ -587,5 +591,5 @@
       }
     }
   ],
-  "configFileVersion": 2
+  "configFileVersion": 2.1
 }
