@@ -61,6 +61,27 @@
               pkg = recent-files-obsidian;
             }
             {
+              pkg = templater-obsidian;
+              settings = {
+                data_version = 2;
+                command_timeout = 5;
+                templates_folder = "templates";
+                templates_pairs = [];
+                trigger_on_file_creation_mode = "none";
+                jump_to_cursor_after_file_name = true;
+                shell_path = "";
+                user_scripts_folder = "";
+                folder_templates = [];
+                file_templates = [];
+                syntax_highlighting = true;
+                syntax_highlighting_mobile = false;
+                enabled_templates_hotkeys = [];
+                startup_templates = [];
+                intellisense_render = "1";
+                ignore_folders_on_creation = [];
+              };
+            }
+            {
               pkg = obsidian-linter;
               settings = {
                 ruleConfigs = {
