@@ -53,6 +53,7 @@
             screen_time_enabled = true;
 
             shell = {
+              greeter_sync.auto_sync = true;
               avatar_path = "${inputs.self.outPath}/config/images/pfp.png";
               settings_show_advanced = true;
               launch_apps_as_systemd_services = true;
