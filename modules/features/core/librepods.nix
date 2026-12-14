@@ -1,5 +1,5 @@
 {...}: {
-  flake.nixosModules.services_librepods = {
+  flake.nixosModules.services_core = {
     pkgs,
     lib,
     ...
